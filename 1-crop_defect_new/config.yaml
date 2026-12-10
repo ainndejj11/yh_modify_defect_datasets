@@ -260,36 +260,64 @@ global:
   # 全局缺陷不需要部件类别
   component_classes: []
 
-  # 全局缺陷类别（28类，全图不裁切）
+  # 全局缺陷类别（56类）
   defect_classes:
-    - gt_yw
-    - ddx_dg
-    - ddx_sg
-    - ddx_yw
-    - ddx_ss
-    - ddx_xs
-    - fzc_px
-    - fzc_hy
-    - fzc_sh
-    - xjqx
-    - nc
+    - bsp_sh
+    - bsp_twbq
     - fc
+    - fnc_sh
+    - fnc_wdk
     - gt_dyjj
+    - gt_qls
+    - gt_tcbx
+    - gt_yw
+    - nc
+    - qnq_sh
+    - xjqx
+    - ddx_sg
+    - ddx_dg
+    - ddx_ss
+    - ddx_yw
+    - ddx_xs
+    - yjs_sg
+    - fzc_hycp
+    - fzc_sh
+    - fzc_px
+    - fzc_xs
+    - uxls_sd
     - jyh_azbgf
     - jyh_qx
     - jyh_sh
     - jyh_tl
     - jyh_zs
-    - jyh_qs
+    - xzazbgf
+    - xztc
+    - lsqlm
+    - lsqbm
+    - lslmqk
+    - jjqls
+    - xjjxs
+    - xcxj_lslybz
+    - xcxj_dpbp
+    - lsqdp
+    - wtxztc
+    - lsqxz
+    - uxls_xs
+    - uxgh_xs
+    - qtgh_xs
+    - wtgb_xs
+    - lb_xs
+    - zjgb_xs
+    - fzc_hy
     - td_wjj
     - td_dc
     - td_ttc
-    - fnc_sh
-    - fnc_wdk
-    - qnq_sh
-    - bsp_sh
-    - bsp_twbq
-    - fzc_hycp
+    - gt_xs
+    - tzb_xs
+    - jyh_xs
+    - fhjyz_sqzw
+    - bljyz_sqzw
+    - tcjyz_sqzw
 
   # 全局缺陷不需要面积阈值（不做裁切）
   overlap_thresholds: {}
@@ -297,8 +325,18 @@ global:
   # 全局缺陷不做扩充
   expand_component: false
 
-  # 类别映射（如果需要）
-  class_mapping: {}
+  # 类别映射（原始类别 -> 最终类别），与挂点一致
+  class_mapping:
+    xcxj_lsqlm: lsqlm
+    lmsd: lslmqk
+    xjjsd: lslmqk
+    gt_bmqk: lslmqk
+    xcxj_qls: jjqls
+    xdxs: xjjxs
+    lmxs: xjjxs
+    xcxj_lsqdp: lsqdp
+    nzxj_lsqdp: lsqdp
+    dxjj_lsqdp: lsqdp
 
 
 # ==================== 其余全局配置（目前都无关） ====================
